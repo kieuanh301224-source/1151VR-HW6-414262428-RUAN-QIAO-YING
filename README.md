@@ -1,4 +1,4 @@
-<img width="458" height="256" alt="Ảnh chụp màn hình 2026-11-27 214429" src="https://github.com/user-attachments/assets/68304cd7-21a4-44f8-9b21-52a6e39eb5ec" />1151VR-HW6-414262428-RUAN-QIAO-YING
+1151VR-HW6-414262428-RUAN-QIAO-YING
 
 1.專案載圖： <img width="458" height="256" alt="Ảnh chụp màn hình 2026-11-27 214429" src="https://github.com/user-attachments/assets/43a9fec1-0b77-47d5-b7d9-95bdcb8a4ada" />
 
